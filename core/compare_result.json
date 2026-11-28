@@ -1,0 +1,50 @@
+{
+  "baseline_vs_optimized": {
+    "expr": "z**3 + 1/z",
+    "resolution": 800,
+    "timing": {
+      "grid": 0.008227299898862839,
+      "grid_opt": 0.004485599929466844,
+      "eval": 0.029189999913796782,
+      "eval_opt": 0.029899899964220822,
+      "range": 0.007736100000329316,
+      "range_opt": 0.006805700017139316,
+      "render": 0.11631010007113218,
+      "render_opt": 0.09775600000284612
+    },
+    "memory_bytes": {
+      "grid_meshgrid": 20480000,
+      "grid_broadcast": 10240000,
+      "rgb_float64": 15360000,
+      "rgb_uint8": 1920000
+    },
+    "correctness": {
+      "grid_max_abs_err": 0.0,
+      "range_max_abs_err": 0.0,
+      "color_max_abs_u8": 1
+    }
+  },
+  "mpmath_vs_numpy": [
+    {
+      "resolution": 50,
+      "n_points": 2500,
+      "numpy_s": 9.220000356435776e-05,
+      "mpmath_s": 0.08485799992922693,
+      "speedup": 920.3687272093657
+    },
+    {
+      "resolution": 100,
+      "n_points": 10000,
+      "numpy_s": 0.0003619999624788761,
+      "mpmath_s": 0.35511080001015216,
+      "speedup": 980.9691624785017
+    },
+    {
+      "resolution": 200,
+      "n_points": 40000,
+      "numpy_s": 0.0019261999987065792,
+      "mpmath_s": 1.4027047000126913,
+      "speedup": 728.2238090305218
+    }
+  ]
+}
